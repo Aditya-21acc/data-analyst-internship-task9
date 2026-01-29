@@ -1,0 +1,9 @@
+analysis_type,dimension_value,total_sales
+Category,Furniture,10800
+Category,Office Supplies,900
+Category,Technology,67300
+Region,West,3400
+Region,East,55100
+Region,South,12200
+Region,North,8300
+Month,2023-01,79000
